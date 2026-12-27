@@ -6223,7 +6223,7 @@ msgid "Link Type"
 msgstr ""
 
 msgid "Link Type:"
-msgstr "ชนิดลิงก์:"
+msgstr "ประเภทลิงก์:"
 
 msgid "Link URL"
 msgstr "URL ของลิงก์"
