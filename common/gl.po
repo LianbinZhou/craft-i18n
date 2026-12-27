@@ -318,7 +318,7 @@ msgid "Automatically"
 msgstr "Automaticamente"
 
 msgid "AutoSave"
-msgstr ""
+msgstr "Autogardado"
 
 msgid "Available"
 msgstr "Dispoñíbel"
