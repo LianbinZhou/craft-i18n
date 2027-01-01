@@ -7012,3 +7012,1786 @@ cameraRaw	Tint	色偏
 	Type JetBrains Mono Regular 24 pt	文字 JetBrains Mono 常规 24 点
 	Type JetBrains Mono Regular 48 pt	文字 JetBrains Mono 常规 48 点
 	“{job}” is still running on this document; wait for it to finish or cancel it (Esc)	“{job}”正在此文档上运行；请等它结束或取消（Esc）
+	  ·  Proxy preview	  ·  代理预览
+	  ·  {count} colors	  ·  {count} 种颜色
+	(default)	（默认）
+	+{n} more	另有 {n} 个
+	1.5 lines	1.5 行
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}：{prs} 个 PR，{commits} 次提交，+{added} / −{deleted} 行（Δ {delta}），+{binAdded} / −{binDeleted} 个二进制资源，{first} – {last}
+	A ( needs a closing )	左 ( 需要右 ) 闭合
+	A ) has no ( before it	) 前面没有对应的 (
+	A [ needs a closing ]	左 [ 需要右 ] 闭合
+	A \\ must be followed by a character it can escape	\\ 后面必须跟一个可转义的字符
+	A built-in workspace has this name.	内置工作区已有此名称。
+	A group name must be a word, used once	组名必须是一个单词，且只能使用一次
+	A range of a [ ] class must go up, as in [a-z]	[ ] 字符类中的范围必须是升序，例如 [a-z]
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	重复计数可以是一个数字、一个数字加逗号，或两个数字且第一个不大于第二个
+	A saved workspace has this name. OK replaces it.	已保存的工作区已有此名称。单击“确定”将替换它。
+	About system details	关于系统详细信息
+	Active symmetry path	活动对称路径
+	Adaptive Wide Angle	自适应广角
+	Add Color	添加颜色
+	Add Constraint…	添加约束…
+	Add a connected shape	添加连接形状
+	Add above	在上方添加
+	Add another {effect}	再添加一个{effect}
+	Add below	在下方添加
+	Add beside	在旁添加
+	Add left	在左侧添加
+	Add right	在右侧添加
+	Add to sampling area	添加到取样区域
+	Add/Remove Keyframe of {name}	添加/移除 {name} 的关键帧
+	Added Order	添加顺序
+	Adjust candle length	调整蜡烛长度
+	After text	文字后方
+	Align dashes	对齐虚线
+	Align dashes to corners and path ends	将虚线对齐到角点和路径端点
+	Align text to the bottom	文字底端对齐
+	Align text to the top	文字顶端对齐
+	All Except Camera Data and Develop Settings	除相机数据和 Camera Raw 设置外的全部
+	All Except Develop Settings	除 Camera Raw 设置外的全部
+	All Layers no Adjustments	所有图层（不含调整）
+	All done. We made {n} replacements.	全部完成。共替换 {n} 处。
+	All releases are listed at	所有版本列于
+	Alt Tag	替代标签
+	Alt-click to edit the template	Alt 单击以编辑模板
+	An opening brace needs a closing brace	左花括号需要右花括号闭合
+	An opening bracket needs a closing bracket	左方括号需要右方括号闭合
+	An output intent needs a profile or a condition identifier: the output condition and registry are left out	输出意图需要配置文件或条件标识符：输出条件和注册表将被省略
+	Anchor {i} of {n}	锚点 {i}，共 {n} 个
+	Another entry already has this name	已有另一个条目使用此名称
+	Any Number of Characters	任意多个字符
+	Any Single Character	任意单个字符
+	Appearance of {row}	{row} 的外观
+	Apply Previous Settings	应用上次设置
+	Apply the mask to the layer before removing it?	先对图层应用蒙版，再将其删除吗？
+	Apply {row}	应用 {row}
+	Approved	已批准
+	Aquas	青色
+	Artboard commands	画板命令
+	Artboard {index}, {width} by {height} at {x}, {y}	画板 {index}，{width} × {height}，位于 {x}, {y}
+	At	在
+	At Least	至少
+	At Most	至多
+	Auto-zoom graph height	自动缩放图表高度
+	Back-references (\\1) work in Replace with, not in Find what	反向引用（\\1）可用于“替换为”，不能用于“查找内容”
+	Back-references and look-around are not supported	不支持反向引用和环视
+	Background color	背景色
+	Bar Tab	竖线制表位
+	Before	之前
+	Before text	文字前方
+	Begin Numbering	起始编号
+	Bend {index} of {count}	弯折 {index}，共 {count} 个
+	Black high	黑场上限
+	Black low	黑场下限
+	Black-White	黑-白
+	Blank line	空行
+	Blend Clipped Layers as Group	将剪贴图层混合成组
+	Blend Interior Effects as Group	将内部效果混合成组
+	Blend Mode of {owner}	{owner} 的混合模式
+	Blur pins	模糊引脚
+	Bottom edge	底边
+	Bottom handle	下方控制柄
+	Bottom left corner	左下角
+	Bottom left handle	左下控制柄
+	Bottom right corner	右下角
+	Bottom right handle	右下控制柄
+	Browse inside {crumb}	浏览 {crumb} 内部
+	Browse {crumb}	浏览 {crumb}
+	Brush Settings…	画笔设置…
+	Brush settings sections	画笔设置分区
+	By	按
+	CMYK profile in effect	生效的 CMYK 配置文件
+	Cached data	缓存数据
+	Cancel Optimize	取消优化
+	Cancel Perspective Warp	取消透视变形
+	Cancel Puppet Warp	取消操控变形
+	Cancel warp	取消变形
+	Cannot auto-update this installation type. Please download manually.	无法自动更新此类型的安装。请手动下载。
+	Caps Only	仅大写
+	Capture Date	拍摄日期
+	Center Tab	居中对齐制表位
+	Center text vertically	文字垂直居中
+	Change warp orientation	更改变形方向
+	Chapter Marker	章节标记
+	Check None	全部取消选择
+	Check Now	立即检查
+	Choose	选择
+	Choose Color…	选择颜色…
+	Choose File…	选择文件…
+	Choose a Folder	选择文件夹
+	Choose a folder to load	选择要载入的文件夹
+	Choose a workspace	选择工作区
+	Choosing which metadata to keep is not available yet	暂不支持选择要保留的元数据
+	Clear Highlighting	清除高亮
+	Clear script selection	清除脚本选择
+	Click and drag left to zoom out or right to zoom in continuously.	单击并向左拖动可连续缩小，向右拖动可连续放大。
+	Click below the ramp to add a stop.	单击色带下方以添加色标。
+	Click the slide to take the colour under the pointer	单击滑块以拾取指针下方的颜色
+	Click to add notes	单击以添加注释
+	Click to apply, double-click for Style Options	单击以应用，双击以打开样式选项
+	Click to pick the track's colour	单击以选取轨道颜色
+	Click to refresh histogram with uncached data	单击以使用未缓存的数据刷新直方图
+	Click to show {panel}	单击以显示 {panel}
+	Click to sort.	单击可排序。
+	Clipped to the layer below	已剪贴到下方图层
+	Close Optimize before choosing a save destination.	请先关闭“优化”再选择保存目标。
+	Close panel window	关闭面板窗口
+	Close {name}	关闭 {name}
+	Close {tab}	关闭 {tab}
+	Closest found: {size} for a target of {target}	找到最接近的 {size}，目标为 {target}
+	Col {n}:	第 {n} 列：
+	Collapse (Alt-click: all groups)	折叠（Alt 单击：所有组）
+	Collapse Class and Tag List	折叠分类和标签列表
+	Collapse column to icons	将列折叠为图标
+	Collapse {row}	折叠 {row}
+	Color Label	颜色标签
+	Color Noise Reduction	颜色降噪
+	Color Picker (Background Color)	拾色器（背景色）
+	Color Picker (Foreground Color)	拾色器（前景色）
+	Color Picker (Guides)	拾色器（参考线）
+	Color Picker (Proxy Color)	拾色器（代理颜色）
+	Color Ramp	色带
+	Color Range	色彩范围
+	Color Sampler limit reached: at most {max} points per document	已达到颜色取样器上限：每个文档最多 {max} 个取样点
+	Color Swatch {n}	色板 {n}
+	Color Table Menu	颜色表菜单
+	Color conversion	颜色转换
+	Color model: {model}	颜色模式：{model}
+	Color stop {i} of {n}	颜色色标 {i}，共 {n} 个
+	Color styles	颜色样式
+	Color {n}	颜色 {n}
+	Colours are written as device CMYK, without profiles.	颜色以设备 CMYK 写入，不包含配置文件。
+	Column divider	列分隔线
+	Comment Marker	注释标记
+	Commenting, filling in form fields and signing	注释、填写表单字段和签名
+	Commit Perspective Warp	提交透视变形
+	Commit Puppet Warp	提交操控变形
+	Commit warp	提交变形
+	Condition identifier	条件标识符
+	Confirm	确认
+	Connector	连接线
+	Connector type	连接线类型
+	Constraint lines	约束线
+	Constraint {n}, {orientation}	约束 {n}，{orientation}
+	Contour presets	等高线预设
+	Convert selected keyframes to Auto Bezier	将所选关键帧转换为自动贝塞尔
+	Convert selected keyframes to Hold	将所选关键帧转换为保持
+	Convert selected keyframes to Linear	将所选关键帧转换为线性
+	Convert to destination (preserve numbers)	转换为目标（保留数值）
+	Cool Filter	冷色滤镜
+	Copy Edit Settings	复制编辑设置
+	Copy hex color	复制十六进制颜色
+	Copyright Only	仅版权信息
+	Copyright and Contact Only	仅版权和联系信息
+	Corner {i} of {n}	角 {i}，共 {n} 个
+	Corner {n}	角 {n}
+	Couldn't get the list of languages: {error}	无法获取语言列表：{error}
+	Couldn't install: {error}	无法安装：{error}
+	Couldn't send the report. Try again.	无法发送报告。请重试。
+	Couldn't turn on downloading: {error}	无法开启下载：{error}
+	Counts go up to {max}	计数最大为 {max}
+	Create New Document from Current State	从当前状态创建新文档
+	Create New Snapshot	创建新快照
+	Create Rounded Rectangle	创建圆角矩形
+	Create Star	创建星形
+	Create a character style	创建字符样式
+	Create a new preset from this brush	从此画笔创建新预设
+	Crop & Geometry	裁剪与几何
+	Crop To…	裁剪到…
+	Crop corner, bottom left	裁剪角，左下
+	Crop corner, bottom right	裁剪角，右下
+	Crop corner, top left	裁剪角，左上
+	Crop corner, top right	裁剪角，右上
+	Crop edge, bottom	裁剪边，下
+	Crop edge, left	裁剪边，左
+	Crop edge, right	裁剪边，右
+	Crop edge, top	裁剪边，上
+	Crop frame	裁剪框
+	Crop ratio	裁剪比例
+	Cross Process	交叉冲印
+	Currency	货币
+	Current & Below no Adjustments	当前及以下图层（不含调整）
+	Current brush load	当前画笔载入量
+	Custom Subset	自定义子集
+	DOCUMENT NAME	文档名称
+	Damaged file	文件已损坏
+	Dash / gap lengths in document units	虚线/间隔长度（文档单位）
+	Dash {n}	虚线 {n}
+	Date ({order})	日期（{order}）
+	Day for Night	日景转夜景
+	Decimal Tab	小数点对齐制表位
+	Default fill and stroke	默认填充和描边
+	Default font	默认字体
+	Delete Brush…	删除画笔…
+	Delete Current State	删除当前状态
+	Delete Repeated Word	删除重复单词
+	Delete constraint {n}	删除约束 {n}
+	Delete current path	删除当前路径
+	Delete mask	删除蒙版
+	Delete stop	删除色标
+	Delete the character style	删除字符样式
+	Delete {name}?	删除 {name}？
+	Delete {things}? {names}	删除{things}？{names}
+	Desired File Size (K)	目标文件大小（K）
+	Destination: no RGB or CMYK profile is called “{name}”	目标：没有名为“{name}”的 RGB 或 CMYK 配置文件
+	Destination: {standard} files are CMYK, and “{name}” is an RGB profile	目标：{standard} 文件是 CMYK，而“{name}”是 RGB 配置文件
+	Detach style	分离样式
+	Detach variable	分离变量
+	Differences from the preset	与预设的差异
+	Digital Negative	数字负片
+	Distribute bottom edges	分布底边
+	Distribute horizontal centers	水平居中分布
+	Distribute left edges	分布左边
+	Distribute right edges	分布右边
+	Distribute top edges	分布顶边
+	Distribute vertical centers	垂直居中分布
+	Divide By	划分方式
+	Divide Slice	划分切片
+	Dock	停靠
+	Document Fonts	文档字体
+	Document preview	文档预览
+	Don't include profiles	不包含配置文件
+	Double-click to rename {track}	双击以重命名 {track}
+	Downsampling	缩减像素采样
+	Drag its edge to resize it.	拖动其边缘可调整大小。
+	Drag the top edge to change the height of {track}	拖动顶部边缘以更改 {track} 的高度
+	Drag to change how the room is shared between video and audio tracks	拖动以更改视频和音频轨道之间的空间分配
+	Drag to change the height of {track}	拖动以更改 {track} 的高度
+	Drag to change the width of the track headers	拖动以更改轨道标题的宽度
+	Drag to move the column.	拖动可移动列。
+	Drag to pan · {modifier}+scroll to zoom · Double-click to fit	拖动以平移 · {modifier}+滚轮缩放 · 双击以适合
+	Drag tools to or from the toolbar.	将工具拖入或拖出工具栏。
+	Draw connector	绘制连接线
+	Draw shape	绘制形状
+	Drawer Menu	抽屉菜单
+	Drawn	已绘制
+	Draws background color over foreground colors	用背景色覆盖前景色
+	Duplicate Path…	复制路径…
+	E-mail Address	电子邮件地址
+	E-mail address:	电子邮件地址：
+	East Asian	东亚
+	Easy Ease (F9)	缓入缓出（F9）
+	Easy Ease In (Shift+F9)	缓入（Shift+F9）
+	Easy Ease Out (Ctrl+Shift+F9)	缓出（Ctrl+Shift+F9）
+	Edit Gradient…	编辑渐变…
+	Edit Hyperlink	编辑超链接
+	Edit Marker @ {time}	编辑标记 @ {time}
+	Edit Planes	编辑平面
+	Edit Speed Graph	编辑速度图表
+	Edit Value Graph	编辑数值图表
+	Edit color	编辑颜色
+	Edit page label	编辑页面标签
+	Edit scene label	编辑场景标签
+	Edit script line	编辑脚本行
+	Edit settings copied	已复制编辑设置
+	Edit text to insert glyphs	编辑文本以插入字形
+	Effect Layers	效果图层
+	Efficiency: {value}	效率：{value}
+	Elbow	肘形
+	Elements	元素
+	Elliptical ratio	椭圆比例
+	End of {name}	{name} 的结尾
+	End point	终点
+	End, attached to {target}	终点，连接到 {target}
+	End, free	终点，自由
+	Endnote Mark	尾注标记
+	Enter a time.	输入时间。
+	Erase to History	擦除到历史记录
+	Escape	Esc
+	Every option matches {preset}.	所有选项都匹配 {preset}。
+	Exact dash and gap lengths	精确的虚线和间隔长度
+	Example	示例
+	Expand (Alt-click: all groups)	展开（Alt 单击：所有组）
+	Expand column	展开列
+	Expand {row}	展开 {row}
+	Expansion	扩展
+	Exporting several assets at once needs a folder, which this build can't write to; select one asset at a time	一次导出多个资源需要一个文件夹，但此版本无法写入该文件夹；请一次导出一个资源
+	Exporting several sizes at once needs a folder, which this build can't write to; export one size at a time	一次导出多个尺寸需要一个文件夹，但此版本无法写入该文件夹；请一次导出一个尺寸
+	Favorite {row}	收藏 {row}
+	Field shows	字段显示
+	File changed	文件已更改
+	File navigation	文件导航
+	File size limit (K)	文件大小限制（K）
+	File type: {type}	文件类型：{type}
+	File view	文件视图
+	Files and folders	文件和文件夹
+	Fill area	填充区域
+	Filling in form fields and signing	填写表单字段和签名
+	Filmstrip	胶片栏
+	Filmstrip Orientation	胶片栏方向
+	Filter Gallery	滤镜库
+	Filter Stars	筛选星级
+	Filter by class	按分类筛选
+	Filter fields	筛选字段
+	Filter type	筛选类型
+	Filtering {filters}	正在筛选：{filters}
+	Filters: {n} on	筛选：已启用 {n} 项
+	Find whole words only	只查找完整单词
+	First Line Indent	首行缩进
+	Fit all graphs to view	使所有图表适合视图
+	Fit selection to view	使所选内容适合视图
+	Flattener preset	拼合器预设
+	Fold {group}	折叠 {group}
+	Folder path	文件夹路径
+	Font information is loading.	正在加载字体信息。
+	Font preview: {family}	字体预览：{family}
+	Fonts are embedded as subsets of the characters used: a subset threshold below 100% is not applied	字体以所用字符的子集形式嵌入：低于 100% 的子集阈值不生效
+	Footnote Mark	脚注标记
+	Foreground color	前景色
+	Fuzziness	容差
+	Gap {n}	间隔 {n}
+	General Blending	常规混合
+	Get Language Pack	获取语言包
+	GitHub's request limit was reached. Try again later.	已达到 GitHub 的请求上限。请稍后再试。
+	Go to next keyframe of {name}	转到 {name} 的下一个关键帧
+	Go to previous keyframe of {name}	转到 {name} 的上一个关键帧
+	Gradient line	渐变线
+	Gradient options	渐变选项
+	Grain Roughness	颗粒粗糙度
+	H (pixels)	高（像素）
+	HDR levels (cd/m²)	HDR 级别（cd/m²）
+	HTML Text	HTML 文本
+	HTML and Images	HTML 和图像
+	Hanging	悬挂
+	Harmony colors	和谐色
+	Hide styles	隐藏样式
+	Hide {pane}	隐藏 {pane}
+	High (8-9)	高（8-9）
+	High Dynamic Range	高动态范围
+	High Quality Print	高质量打印
+	Highlight All	全部高亮
+	Highlight Split	高光拆分
+	Highlight click	单击时高亮
+	Highlights from	高光下限
+	History Brush Source	历史记录画笔源
+	Hold {chord}	按住 {chord}
+	Horizontal distortion	水平扭曲
+	Horizontal ruler	水平标尺
+	Horizontal scroll bar	水平滚动条
+	Horizontal skew	水平倾斜
+	Hue {hue} degrees, brightness {brightness} %	色相 {hue} 度，明度 {brightness} %
+	Hue {hue} degrees, saturation {saturation} %	色相 {hue} 度，饱和度 {saturation} %
+	If you have the font file, add it with Add Font… at the end of this list.	如果您有字体文件，请使用此列表末尾的“添加字体…”将其加入。
+	Image Sizing	图像大小
+	Image box	图像框
+	In handle	入控制柄
+	In to Out	从入点到出点
+	Include all profiles	包含所有配置文件
+	Include destination profile	包含目标配置文件
+	Include system details	包含系统详细信息
+	Include tagged source profiles	包含带标记的源配置文件
+	Include {attribute}	包括 {attribute}
+	Indic fonts	印度语系字体
+	Input Levels	输入色阶
+	Input black	输入黑场
+	Input white	输入白场
+	Input {x}, Output {y}	输入 {x}，输出 {y}
+	Input {x}, Output {y}, corner	输入 {x}，输出 {y}，角点
+	Inserting, deleting and rotating pages	插入、删除和旋转页面
+	Insert…	插入…
+	Inset X	内缩 X
+	Inset Y	内缩 Y
+	Install ({size})	安装（{size}）
+	Installing… {percent}	正在安装… {percent}
+	Invalid color	无效颜色
+	Issue type	问题类型
+	Justification needs a text box; point text has none	两端对齐需要文本框；点文字没有文本框
+	Justify low	底部对齐
+	Larger Thumbnails	较大缩略图
+	Layer Comp	图层复合
+	Layer Mask Hides Effects	图层蒙版隐藏效果
+	Leave both fields empty to remove the password.	将两个字段都留空以移除密码。
+	Left Tab	左对齐制表位
+	Left edge	左边
+	Left handle	左侧控制柄
+	Length {length}, angle {angle}°	长度 {length}，角度 {angle}°
+	Licenses	许可
+	Limit File Size To	将文件大小限制为
+	Load Color Table…	载入颜色表…
+	Load Settings	载入设置
+	Load Solid Colors Only	仅载入纯色
+	Lock Colors	锁定颜色
+	Long Side	长边
+	Long edge	长边
+	Low (0-4)	低（0-4）
+	Low resolution (150 ppi)	低分辨率（150 ppi）
+	Main menu	主菜单
+	Make all settings the same	使所有设置相同
+	Map Colors to Transparent	将颜色映射为透明
+	Mark for Deletion	标记为删除
+	Marked for Deletion	已标记为删除
+	Marker Color:	标记颜色：
+	Marker bin	标记箱
+	Marker bin: drag a marker to the time ruler	标记箱：将标记拖到时间标尺上
+	Math Symbols	数学符号
+	Matte color	杂边颜色
+	Maximum (10-12)	最高（10-12）
+	Medium (5-7)	中（5-7）
+	Megapixels	百万像素
+	Message Text	消息文本
+	Midpoint {i}	中点 {i}
+	Midtone Split	中间调拆分
+	Midtones from	中间调下限
+	Midtones to	中间调上限
+	Mirror type	镜像类型
+	Mono High Contrast	单色高对比度
+	More ({row})	更多（{row}）
+	More chips	更多标签
+	More image settings	更多图像设置
+	Move Paste	移动粘贴
+	Move Playhead	移动播放头
+	Move panel column	移动面板列
+	Move panel window	移动面板窗口
+	Move tab group	移动标签组
+	Multi-Camera Record On/Off	多机位录制开/关
+	Mute Track	静音轨道
+	Name part {n}	名称部分 {n}
+	New Brush Preset	新建画笔预设
+	New Document with Layer Mask	新建带图层蒙版的文档
+	New Guide Layout	新建参考线版面
+	New Layer with Layer Mask	新建带图层蒙版的图层
+	New Plane	新建平面
+	New Preset	新建预设
+	New Slice	新建切片
+	New color	新颜色
+	New gradient preset	新建渐变预设
+	Next Mode	下一种模式
+	Next row	下一行
+	Next: {name}	下一个：{name}
+	No Image	无图像
+	No Indic preset	无印度语系预设
+	No Label	无标签
+	No Transparency Dither	无透明度仿色
+	No brush preset is selected	未选择画笔预设
+	No conversion	不转换
+	No data	无数据
+	No downsampling	不缩减像素采样
+	No errors	没有错误
+	No fields match	没有匹配的字段
+	No file dialog can open: {cause}. Install xdg-desktop-portal with a backend (xdg-desktop-portal-gtk, -kde or -gnome) and libdbus, or zenity. Meanwhile, drop a file onto the window or paste a copied image.	无法打开文件对话框：{cause}。请安装带有后端（xdg-desktop-portal-gtk、-kde 或 -gnome）的 xdg-desktop-portal 和 libdbus，或安装 zenity。在此期间，可以将文件拖到窗口上，或粘贴复制的图像。
+	No file picker is available here.	此处没有可用的文件选择器。
+	No findings	没有发现问题
+	No folder chosen	未选择文件夹
+	No history	没有历史记录
+	No items to show.	没有可显示的项。
+	No matches found.	未找到匹配项。
+	No metadata found	未找到元数据
+	No notes.	没有注释。
+	No pages	没有页面
+	No photos match the filter	没有符合筛选条件的照片
+	No printers match.	没有匹配的打印机。
+	No profile is called “{name}”: the output intent names it without embedding it	没有名为“{name}”的配置文件：输出意图只命名它而不嵌入
+	No scopes shown	未显示示波器
+	No similar fonts: that font doesn't say what it looks like.	没有相似字体：该字体未提供外观信息。
+	No writer for this format yet	此格式尚无写入器
+	Not in RAW Develop yet	尚未在 RAW 显影中提供
+	Notes:	注释：
+	Nothing before the repeat (*, +, ? or a count)	重复符（*、+、? 或计数）前面没有内容
+	Noto Sans - Devanagari	Noto Sans - 天城文
+	Noto Sans - Gujarati	Noto Sans - 古吉拉特文
+	Noto Sans - South Indian	Noto Sans - 南印度文
+	Noto Serif - Devanagari	Noto Serif - 天城文
+	Noto Serif - Gujarati	Noto Serif - 古吉拉特文
+	Noto Serif - South Indian	Noto Serif - 南印度文
+	Number must be a whole number from {min} to {max}	数字必须是从 {min} 到 {max} 的整数
+	Offset Y	偏移 Y
+	Offset bottom	下偏移
+	Offset left	左偏移
+	Offset top	上偏移
+	On toolbar	在工具栏上
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	只有您可以开启下载：请自行单击按钮。开启后，智能体即可安装。
+	Opacity midpoint {i}	不透明度中点 {i}
+	Opacity of {owner}	{owner} 的不透明度
+	Opacity stop {i} of {n}	不透明度色标 {i}，共 {n} 个
+	Open Anyway	仍然打开
+	Open Link	打开链接
+	Open password	打开密码
+	Open path. Arrow keys move the newest anchor. Enter or Escape ends the path.	开放路径。方向键移动最新的锚点。按 Enter 或 Esc 结束路径。
+	Open path. Enter or Escape ends it; Direct Selection moves its anchors with the arrow keys.	开放路径。按 Enter 或 Esc 结束；使用直接选择工具可用方向键移动其锚点。
+	Open this mark in Source monitor	在源监视器中打开此标记
+	Optical size	光学尺寸
+	Optics	光学
+	Optimized to {size} for a target of {target}	已优化到 {size}，目标为 {target}
+	Oranges	橙色
+	Order: Hue	顺序：色相
+	Order: Luminance	顺序：亮度
+	Order: Popularity	顺序：使用频率
+	Order: Unsorted	顺序：未排序
+	Orientation of constraint {n}	约束 {n} 的方向
+	Out handle	出控制柄
+	Output Levels	输出色阶
+	Output Settings…	输出设置…
+	Output Sharpening	输出锐化
+	Output black	输出黑场
+	Output condition	输出条件
+	Output intent profile	输出意图配置文件
+	Output intent profile: no profile is called “{name}”, and a {standard} output intent embeds its profile	输出意图配置文件：没有名为“{name}”的配置文件，而 {standard} 输出意图会嵌入其配置文件
+	Output intent profile: no profile is called “{name}”: a {standard} output intent embeds a profile, or names a registered printing condition (condition identifier and registry)	输出意图配置文件：没有名为“{name}”的配置文件：{standard} 输出意图会嵌入配置文件，或指定注册的印刷条件（条件标识符和注册表）
+	Output intent profile: {standard} files print in CMYK, and “{name}” is an RGB profile	输出意图配置文件：{standard} 文件以 CMYK 打印，而“{name}”是 RGB 配置文件
+	Output intent profile: “{name}” is a grey profile, which can't be a {standard} output intent	输出意图配置文件：“{name}”是灰度配置文件，不能用作 {standard} 输出意图
+	Output white	输出白场
+	Overview	概览
+	PDF layers need PDF 1.5 or later: every layer is plain page content	PDF 图层需要 PDF 1.5 或更高版本：每个图层都是普通页面内容
+	PDF/A files carry their own output intent: the output intent and Trapped entries are left out	PDF/A 文件自带输出意图：输出意图和 Trapped 条目将被省略
+	Pane options	窗格选项
+	Panel Menu	面板菜单
+	Panel locations are always saved in the workspace.	面板位置始终保存在工作区中。
+	Password strength	密码强度
+	Passwords can have up to {limit} bytes	密码最多可包含 {limit} 个字节
+	Paste Edit Settings	粘贴编辑设置
+	Paste Width	粘贴宽度
+	Path being drawn	正在绘制的路径
+	Path list	路径列表
+	Pattern Fill	图案填充
+	Pattern: {name}	图案：{name}
+	Pause Play Around Edit	暂停播放编辑点前后
+	Peak saturation {saturation} %, mean hue {hue} degrees	峰值饱和度 {saturation} %，平均色相 {hue} 度
+	Percentile:	百分位：
+	Permissions need a password: without one they are not applied	权限需要密码：没有密码时不会应用
+	Perspective Crop To…	透视裁剪到…
+	Perspective Warp options	透视变形选项
+	Perspective crop	透视裁剪
+	Pg {n}	页 {n}
+	Pick a date	选择日期
+	Pick by	依据
+	Pick up wet paint from all layers	从所有图层拾取湿颜料
+	Picture part	图片部分
+	Picture source	图片来源
+	Picture: {name}	图片：{name}
+	Pin {n} of {count}	引脚 {n}，共 {count} 个
+	Pin {n}, Blur Angle {amount}	引脚 {n}，模糊角度 {amount}
+	Pin {n}, Blur {amount}	引脚 {n}，模糊 {amount}
+	Pixel Dimensions	像素尺寸
+	Plane corners	平面角
+	Plane {n}, {corner}	平面 {n}，{corner}
+	Plane {plane}, corner {corner}	平面 {plane}，角 {corner}
+	Play Around Edit	播放编辑点前后
+	Point {i} of {n}	点 {i}，共 {n} 个
+	Position of {row}	{row} 的位置
+	Preferences were reset; the unreadable file was kept as {path}.	首选项已重置；无法读取的文件已保存为 {path}。
+	Preferences won't be saved: {reason}	首选项将不会保存：{reason}
+	Press Quality	印刷质量
+	Pressure controls opacity	压力控制不透明度
+	Pressure controls size	压力控制大小
+	Preview failed	预览失败
+	Preview failed: {error}	预览失败：{error}
+	Preview unavailable	预览不可用
+	Preview {n} ms	预览 {n} 毫秒
+	Preview {n} ms, {backend}	预览 {n} 毫秒，{backend}
+	Preview: sheet {p} of {n}	预览：第 {p} 张，共 {n} 张
+	Previous row	上一行
+	Previous: {name}	上一个：{name}
+	Print Settings	打印设置
+	Printer mark type	印刷标记类型
+	Process Version	处理版本
+	Profile inclusion	配置文件包含
+	Protractor point	量角器点
+	Puppet Warp options	操控变形选项
+	Purples	紫色
+	Quality band	质量等级
+	R:	R：
+	Range `{range}` is empty	范围 `{range}` 为空
+	Range `{range}`: `{part}` is not a number from 1 to {count}	范围 `{range}`：`{part}` 不是 1 到 {count} 之间的数字
+	Range `{range}`: `{part}` names no number	范围 `{range}`：`{part}` 未指定数字
+	Range `{range}`: `{part}` runs backwards	范围 `{range}`：`{part}` 顺序反向
+	Rating of {name}	{name} 的评级
+	Raw files	RAW 文件
+	Reading the folder…	正在读取文件夹…
+	Recent brushes	最近使用的画笔
+	Record script mark on row {n}	在第 {n} 行记录脚本标记
+	Recover Unsaved Work	恢复未保存的工作
+	Reference point	参考点
+	Registry name	注册表名称
+	Release Notes	版本说明
+	Remove Link	移除链接
+	Remove Location Info	移除位置信息
+	Remove this {effect}	移除此{effect}
+	Remove “{name}”	移除“{name}”
+	Rendering preview	正在渲染预览
+	Rendering…	正在渲染…
+	Repeated Word:	重复的单词：
+	Replace Fonts	替换字体
+	Replace With	替换为
+	Replace file	替换文件
+	Replace it with this document, or cancel and use Save As to keep both.	用本文档替换它，或者取消并使用“存储为”保留两者。
+	Report a Bug	报告错误
+	Report a Bug…	报告错误…
+	Report sent. Thank you!	报告已发送。谢谢！
+	Reset Columns	重置列
+	Reset Zero Point	重置零点
+	Reset to Open	重置为打开时状态
+	Reset warp	重置变形
+	Resize views	调整视图大小
+	Resolution (pixels/inch)	分辨率（像素/英寸）
+	Restart to Update	重启以更新
+	Restore current color	恢复当前颜色
+	Restore to original size	恢复为原始大小
+	Restore {title} defaults	恢复 {title} 的默认设置
+	Results for "{text}" in Tools & Features	“{text}”在工具和功能中的结果
+	Results hidden	结果已隐藏
+	Ribbon menu	功能区菜单
+	Right Tab	右对齐制表位
+	Right edge	右边
+	Right handle	右侧控制柄
+	Rotate All Windows	旋转所有窗口
+	Rotate all open document windows when using the Rotate View tool	使用旋转视图工具时旋转所有打开的文档窗口
+	Rotation compass	旋转罗盘
+	Row options	行选项
+	Row {row}, column {column}	行 {row}，列 {column}
+	Row {row}, column {column}, down handle	行 {row}，列 {column}，下控制柄
+	Row {row}, column {column}, left handle	行 {row}，列 {column}，左控制柄
+	Row {row}, column {column}, right handle	行 {row}，列 {column}，右控制柄
+	Row {row}, column {column}, up handle	行 {row}，列 {column}，上控制柄
+	Rubber Band	橡皮筋
+	Rule	规则
+	Ruler origin	标尺原点
+	Ruler units	标尺单位
+	Run Length	行程编码
+	Sample color from the screen	从屏幕取样颜色
+	Sample thumbnail	取样缩略图
+	Sample tools	取样工具
+	Save Color Table…	存储颜色表…
+	Save Custom Preset As…	将自定义预设另存为…
+	Save Image	存储图像
+	Save Images progress	存储图像进度
+	Save Images…	存储图像…
+	Save Options	存储选项
+	Save Path…	存储路径…
+	Save and Update	保存并更新
+	Save as DNG	存储为 DNG
+	Save for Web (Legacy)	存储为 Web 所用格式（旧版）
+	Save in New Location	存储在新位置
+	Save in Same Location	存储在相同位置
+	Saving your own presets is not available yet	暂不支持保存您自己的预设
+	Saving your work…	正在保存工作…
+	Saving {k} of {count}	正在保存第 {k} 个，共 {count} 个
+	Sc {n}	场 {n}
+	Scale X	缩放 X
+	Scale Y	缩放 Y
+	Scratch: {used}/{available}	暂存盘：{used}/{available}
+	ScreenTip:	屏幕提示：
+	Scroll all open document windows when using the hand tool	使用抓手工具时滚动所有打开的文档窗口
+	Scroll down	向下滚动
+	Scroll left	向左滚动
+	Scroll right	向右滚动
+	Scroll take columns	滚动镜头列
+	Scroll up	向上滚动
+	Search Tools	搜索工具
+	Search cleared	搜索已清除
+	Search printers	搜索打印机
+	Second	秒
+	Segmentation Marker	分段标记
+	Select a place in this document:	选择此文档中的位置：
+	Select an artboard or a layer inside one.	请选择一个画板或画板内的图层。
+	Select at least one asset to export	请至少选择一个要导出的资源
+	Select layers with {name}	选择具有 {name} 的图层
+	Select {name}	选择 {name}
+	Selected Slices	所选切片
+	Selected stop	所选色标
+	Selection Preview	选区预览
+	Selection end	选区终点
+	Selection outline	选区轮廓
+	Selection start	选区起点
+	Send Report	发送报告
+	Sending report…	正在发送报告…
+	Separate Dimensions	分离维度
+	Sequence Display	序列显示
+	Serial Letter (A, B, C…)	字母序号（A, B, C…）
+	Serial Letter (a, b, c…)	字母序号（a, b, c…）
+	Set Label	设置标签
+	Set Password	设置密码
+	Set Rating	设置评级
+	Set font size	设置字体大小
+	Set font style	设置字体样式
+	Set smoothing for stroke\nUse higher values to reduce the shakiness of brush strokes	设置描边平滑度\n使用较高的值可减少画笔描边的抖动
+	Set the amount of paint on the brush	设置画笔上的颜料量
+	Set the amount of paint picked up from the Canvas	设置从画布拾取的颜料量
+	Set the brush angle and roundness	设置画笔角度和圆度
+	Set the brush hardness	设置画笔硬度
+	Set the color mixing ratio for stroke	设置描边的混色比例
+	Set the diameter for the primary brush and scale the dual brush	设置主画笔的直径并缩放双画笔
+	Set {row} as History Brush Source	将 {row} 设为历史记录画笔源
+	Settings groups	设置组
+	Setup thumbnail	设置缩略图
+	Several descriptions	多个描述
+	Shades of gray	灰度级
+	Shadow Split	阴影拆分
+	Shadows Tint	阴影色调
+	Shadows up to	阴影上限
+	Shallow	浅
+	Shares your OS and version, CPU, memory, and available graphics and frame timing details.	共享您的操作系统及版本、CPU、内存，以及可用的图形和帧计时详细信息。
+	Sheet {p} of {n}	第 {p} 张，共 {n} 张
+	Shift to Web Palette	转换到 Web 调色板
+	Short Side	短边
+	Short edge	短边
+	Show Me	显示给我看
+	Show Me: {name}	显示给我看：{name}
+	Show Recent Brushes	显示最近使用的画笔
+	Show Reference Graph	显示参考图表
+	Show Reference Point	显示参考点
+	Show Search Bar	显示搜索栏
+	Show Selected Properties (else all animated properties)	显示所选属性（否则显示所有动画属性）
+	Show a dot when there is something new	有新内容时显示圆点
+	Show favorite fonts	显示收藏的字体
+	Show fonts similar to {row}	显示与 {row} 相似的字体
+	Show in file manager	在文件管理器中显示
+	Show in one column	显示为一列
+	Show in two columns	显示为两列
+	Show replace	显示替换
+	Show similar fonts	显示相似字体
+	Show styles	显示样式
+	Show the licenses of the code this app uses	显示此应用所用代码的许可
+	Show the models that helped build this app	显示协助构建此应用的模型
+	Show the people who built this app	显示构建此应用的人员
+	Show the version and the links	显示版本和链接
+	Show the whole path	显示完整路径
+	Show variable fonts	显示可变字体
+	Show {pane}	显示 {pane}
+	Show {row}	显示 {row}
+	Shutter Speed	快门速度
+	Side (pixels)	边长（像素）
+	Similar fonts	相似字体
+	Similar to {family}…	与 {family} 相似…
+	Similar to {family}… {filtering}	与 {family} 相似… {filtering}
+	Skin Tones	肤色
+	Skip Tour	跳过导览
+	Slice Background Color	切片背景色
+	Slice Type	切片类型
+	Slice commands	切片命令
+	Slice {number}, {origin}, {width} by {height} at {x}, {y}	切片 {number}，{origin}，{width} × {height}，位于 {x}, {y}
+	Slip: {frames} frame	滑动：{frames} 帧
+	Slip: {frames} frames	滑动：{frames} 帧
+	Smaller Thumbnails	较小缩略图
+	Smallest File Size	最小文件大小
+	Smoothing options	平滑选项
+	Softer	更柔和
+	Solo Track	独奏轨道
+	Sort By	排序方式
+	Source patch	源修补
+	Spacing after	段后间距
+	Spacing before	段前间距
+	Spacing must be from {min} to {max}	间距必须在 {min} 到 {max} 之间
+	Split A In	拆分 A 入点
+	Split A Out	拆分 A 出点
+	Split V In	拆分 V 入点
+	Split V Out	拆分 V 出点
+	Standard colors	标准颜色
+	Standard vertical Roman alignment	标准西文垂直对齐
+	Star Rating	星级
+	Start With	起始方式
+	Start point	起点
+	Start, attached to {target}	起点，连接到 {target}
+	Start, free	起点，自由
+	Still rendering…	仍在渲染…
+	Stop Saving	停止保存
+	Strength: {strength}	强度：{strength}
+	Stroke Emboss	描边浮雕
+	Stroke weight {weight}	描边粗细 {weight}
+	Style name	样式名称
+	Subject:	主题：
+	Subsample	次采样
+	Subset fonts below	字体子集化阈值
+	Subtract from sampling area	从取样区域减去
+	Success	成功
+	Swap fill and stroke	交换填充和描边
+	Swatch library	色板库
+	Swatches could not be exported: {reason}	无法导出色板：{reason}
+	Swatches could not be imported: {reason}	无法导入色板：{reason}
+	Swatches imported with changes	色板已导入，但有更改
+	Sync with System	与系统同步
+	Synchronize	同步
+	Tab Selector: {kind}	制表符选择器：{kind}
+	Take coverage	镜头覆盖率
+	Tear Off Group	拆分工具组
+	Text end	文字终点
+	Text of name part {n}	名称部分 {n} 的文本
+	Text start	文字起点
+	That password is not correct.	该密码不正确。
+	The Find what text is longer than {max} characters	“查找内容”文本超过 {max} 个字符
+	The app	应用
+	The cell's text is the slice's HTML text.	单元格的文本是切片的 HTML 文本。
+	The color table is not available because the preview could not be encoded.	颜色表不可用，因为无法对预览进行编码。
+	The columns or rows, their size and gutter must fit inside the margins.	列或行的大小和间隔必须位于页边距内。
+	The current workspace can't be deleted.	无法删除当前工作区。
+	The display profile can't be read: {reason}	无法读取显示器配置文件：{reason}
+	The expression is too big	表达式过大
+	The file is missing	文件缺失
+	The file was not found.	未找到该文件。
+	The font list is ready.	字体列表已就绪。
+	The format has no groups; the swatches were written as one list.	该格式不支持分组；色板已写为一个列表。
+	The layout would make too many guides.	此版面将生成过多参考线。
+	The margins must leave space inside the target.	页边距必须在目标内留出空间。
+	The name in the save dialog was “{answered}”.	保存对话框中的名称为“{answered}”。
+	The open and permissions passwords must differ	打开密码和权限密码必须不同
+	The picture could not be made	无法生成图片
+	The picture could not be read	无法读取图片
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	首选项文件中包含 {app} 无法读取的 {paths} 的值。这些设置已恢复默认值；其余首选项已加载。
+	The shape's position is out of range	形状的位置超出范围
+	The system's file dialog can't be used: {cause}. You can drop a file onto the window or paste a copied image.	无法使用系统文件对话框：{cause}。可以将文件拖到窗口上，或粘贴复制的图像。
+	The thumbnail could not be made	无法生成缩略图
+	The update check failed.	更新检查失败。
+	The update could not be installed: {reason}	无法安装更新：{reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	更新已安装。关闭 {app} 即可完成；它会自行重启。
+	This Layer	此图层
+	This flag is not supported	不支持此标志
+	This format holds 8 bits per channel	此格式每通道 8 位
+	This is not a valid regular expression	这不是有效的正则表达式
+	This is not a web address.	这不是网页地址。
+	This plane's perspective is invalid	此平面的透视无效
+	This plane's perspective is questionable	此平面的透视可疑
+	This tool is already on the toolbar, grouped with other tools. To remove it, close this drawer, pick the tool from its group on the toolbar, then reopen the drawer and drag the tool's button into this list.	此工具已在工具栏上，并与其他工具编为一组。要将其移除，请关闭此抽屉，在工具栏上的工具组中选取该工具，然后重新打开抽屉，将该工具的按钮拖到此列表中。
+	This tool is already on the toolbar. To remove it, drag it from the toolbar into this list.	此工具已在工具栏上。要将其移除，请把它从工具栏拖到此列表中。
+	This wildcard pattern can't be searched for	无法搜索此通配符模式
+	Through Edit	穿越编辑
+	Tile picture as texture	将图片平铺为纹理
+	Time scroll bar	时间滚动条
+	Time:	时间：
+	Timing	计时
+	Timing: {value}	计时：{value}
+	To Do	待办
+	Toggle Character and Paragraph panels	切换字符和段落面板
+	Toggle Sync Lock	切换同步锁定
+	Toggle Track Lock	切换轨道锁定
+	Toggle Track Output	切换轨道输出
+	Toggle effect	切换效果
+	Toggle the height of {track}	切换 {track} 的高度
+	Toggle track targeting	切换轨道目标
+	Tone zones	色调区域
+	Tools and features	工具和功能
+	Top edge	顶边
+	Top handle	上方控制柄
+	Top left corner	左上角
+	Top left handle	左上控制柄
+	Top of the Document	文档顶部
+	Top right corner	右上角
+	Top right handle	右上控制柄
+	Track Color	轨道颜色
+	Transparency Amount	透明度数量
+	Transparency Dither	透明度仿色
+	Transparency Shapes Layer	透明度形状图层
+	Trim mark weight	裁切线粗细
+	Turn On	开启
+	Turn on Columns, Rows or Margin.	请开启列、行或边距。
+	Two-sided	双面
+	U+{code}  glyph {gid}  ·  {count}	U+{code}  字形 {gid}  ·  {count}
+	Underlying Layer	下方图层
+	Undo {n} Action	撤销 {n} 个操作
+	Unrated	未评级
+	Unshift Colors	取消转换颜色
+	Update and Restart	更新并重启
+	Update checks are turned off in {app}.	在 {app} 中已关闭更新检查。
+	Update ready. Close {app} to install it.	更新已就绪。关闭 {app} 即可安装。
+	Update the character style with the text's overrides	用文本的覆盖设置更新字符样式
+	Updates have not been checked yet.	尚未检查更新。
+	Updating preview	正在更新预览
+	Use relative positioning for reference point	参考点使用相对定位
+	Use {pane} settings	使用 {pane} 设置
+	Useful mixer brush combinations	有用的混合器画笔组合
+	Uses icon pack “{pack}”, which isn't installed; default icons show.	使用了未安装的图标包“{pack}”；将显示默认图标。
+	Vanishing Point options	消失点选项
+	Variable fonts	可变字体
+	Variations	变化
+	Vector Mask Hides Effects	矢量蒙版隐藏效果
+	Vectorscope	矢量示波器
+	Vertical distortion	垂直扭曲
+	Vertical guide	垂直参考线
+	Vertical ruler	垂直标尺
+	Vertical scroll bar	垂直滚动条
+	Vertical skew	垂直倾斜
+	Video and audio tracks	视频和音频轨道
+	View all ({n})	查看全部（{n}）
+	Vignette Highlights	暗角高光
+	Visibility of {row}	{row} 的可见性
+	Visible area horizontal position	可见区域水平位置
+	Visible area vertical position	可见区域垂直位置
+	Visible take columns	可见的镜头列
+	W (pixels)	宽（像素）
+	Warm Filter	暖色滤镜
+	Watermark text	水印文本
+	Web Link	网页链接
+	What went wrong?	出现了什么问题？
+	What's New	新功能
+	What's New…	新功能…
+	White high	白场上限
+	White low	白场下限
+	Whole box	整个方框
+	Whole frame	整个画框
+	Whole perspective crop	整个透视裁剪
+	Width & Height	宽度和高度
+	Wire from {source} to {target}	从 {source} 到 {target} 的连线
+	Wire {number}	连线 {number}
+	Work Area End	工作区域终点
+	Work Area Start	工作区域起点
+	Working values	工作值
+	Write long pages in points	以点为单位写入长页面
+	Written as {text}	写作 {text}
+	X position	X 位置
+	Y position	Y 位置
+	Zoom All Windows	缩放所有窗口
+	Zoom all open document windows when using the Zoom Tool	使用缩放工具时缩放所有打开的文档窗口
+	Zoom direction	缩放方向
+	[ ] needs at least one character	[ ] 中至少需要一个字符
+	[{from}-{to}] is not in ascending order	[{from}-{to}] 不是升序
+	at most {n} Refine Edge Brush stroke: undo some, or reset	最多 {n} 次调整边缘画笔描边：请撤销一部分，或重置
+	at most {n} Refine Edge Brush strokes: undo some, or reset	最多 {n} 次调整边缘画笔描边：请撤销一部分，或重置
+	at most {n} edit: undo some, or reset	最多 {n} 次编辑：请撤销一部分，或重置
+	at most {n} edits: undo some, or reset	最多 {n} 次编辑：请撤销一部分，或重置
+	at most {n} lasso edit: undo some, or reset the fill area	最多 {n} 次套索编辑：请撤销一部分，或重置填充区域
+	at most {n} lasso edits: undo some, or reset the fill area	最多 {n} 次套索编辑：请撤销一部分，或重置填充区域
+	at most {n} point in all Refine Edge Brush strokes: undo some, or reset	所有调整边缘画笔描边中最多 {n} 个点：请撤销一部分，或重置
+	at most {n} point in all edits: undo some, or reset	所有编辑中最多 {n} 个点：请撤销一部分，或重置
+	at most {n} point in all sampling strokes and lasso edits: undo some, or reset	所有取样描边和套索编辑中最多 {n} 个点：请撤销一部分，或重置
+	at most {n} points in all Refine Edge Brush strokes: undo some, or reset	所有调整边缘画笔描边中最多 {n} 个点：请撤销一部分，或重置
+	at most {n} points in all edits: undo some, or reset	所有编辑中最多 {n} 个点：请撤销一部分，或重置
+	at most {n} points in all sampling strokes and lasso edits: undo some, or reset	所有取样描边和套索编辑中最多 {n} 个点：请撤销一部分，或重置
+	at most {n} sampling stroke: undo some, or reset the sampling area	最多 {n} 次取样描边：请撤销一部分，或重置取样区域
+	at most {n} sampling strokes: undo some, or reset the sampling area	最多 {n} 次取样描边：请撤销一部分，或重置取样区域
+	at the media limit	已达媒体上限
+	auto slice	自动切片
+	bottom-left corner	左下角
+	bottom-right corner	右下角
+	by {developer}	作者：{developer}
+	document name	文档名称
+	font '{family}' is not installed; text may render using a fallback face	字体“{family}”未安装；文本可能使用替代字体渲染
+	glyph {gid}  ·  {count}	字形 {gid}  ·  {count}
+	incoming handle	入控制柄
+	layer slice	图层切片
+	linked	已链接
+	outgoing handle	出控制柄
+	picked	已选取
+	radius {radius}	半径 {radius}
+	rejected	已拒绝
+	remove, delete, erase, clear	移除、删除、擦除、清除
+	slices, evenly spaced	个切片，等距分布
+	top-left corner	左上角
+	top-right corner	右上角
+	turn {degrees}°	旋转 {degrees}°
+	user slice	用户切片
+	v{running} to {version}	v{running} 到 {version}
+	{app} Default	{app} 默认
+	{app} Help	{app} 帮助
+	{app} can't find “{text}”.	{app} 找不到“{text}”。
+	{app} found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from {app}'s. Import it?	{app} 在这台电脑上发现来自另一个图像编辑器的键盘快捷键集 {set}：其中 {n} 个快捷键与 {app} 的不同。要导入吗？
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} 正在反复重试；在成功保存之前，关闭应用时首选项更改将会丢失。
+	{app} updated to {version}.	{app} 已更新到 {version}。
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} 使用启动器中选定的版本，因此不会自行更新。
+	{app} {running} is the newest version.	{app} {running} 已是最新版本。
+	{app} {version} is available with the latest features and bug fixes.	{app} {version} 已发布，包含最新功能和错误修复。
+	{app} — Screen Color Picker	{app} — 屏幕拾色器
+	{caption}:	{caption}：
+	{caption}: {value}	{caption}：{value}
+	{channel} channel, {source}	{channel} 通道，{source}
+	{channel} units	{channel} 单位
+	{channel}, drawn	{channel}，已绘制
+	{channel}, {points}	{channel}，{points}
+	{char}, U+{code}	{char}，U+{code}
+	{clip} menu	{clip} 菜单
+	{colors}, {opacities}	{colors}，{opacities}
+	{control}, {axis}	{control}，{axis}
+	{count} is not a valid count	{count} 不是有效的计数
+	{errors}, {warnings}	{errors}，{warnings}
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	这台电脑上未安装 {family}，因此其文本以 {face} 显示。换行和页数可能与创建文档时不同。
+	{field} has a value this page can't show. It is kept as it is.	{field} 的值无法在此页面显示，将保持原样。
+	{field} must be between 1 and {max} pixels	{field} 必须在 1 到 {max} 像素之间
+	{field} must be from {min} to {max}	{field} 必须在 {min} 到 {max} 之间
+	{field} must be {range} (got {value})	{field} 必须为 {range}（实际为 {value}）
+	{font} ({status})	{font}（{status}）
+	{font}: {status}	{font}：{status}
+	{group}: click for the group's menu	{group}：单击打开组菜单
+	{handle}, {layer}	{handle}，{layer}
+	{kind} at {position}	位于 {position} 的{kind}
+	{k} of {count} selected	已选 {k}，共 {count}
+	{label} failed	{label} 失败
+	{label} label	{label} 标签
+	{label} options	{label} 选项
+	{label} standard colours	{label} 标准颜色
+	{label} theme colours	{label} 主题颜色
+	{label}:	{label}：
+	{location}, opacity {opacity}	{location}，不透明度 {opacity}
+	{location}, {hex}	{location}，{hex}
+	{location}, {hex}, opacity {opacity}	{location}，{hex}，不透明度 {opacity}
+	{message}  (×{count})	{message}  （×{count}）
+	{message}, {level}	{message}，{level}
+	{message}, {level}, {age}	{message}，{level}，{age}
+	{min} to {max}	{min} 到 {max}
+	{name}  ·  {width} × {height} px	{name}  ·  {width} × {height} 像素
+	{name} (missing)	{name}（缺失）
+	{name} (modified)	{name}（已修改）
+	{name} ({k}/{count} Selected)	{name}（已选 {k}/{count}）
+	{name} ({n} of {count})	{name}（第 {n} 个，共 {count} 个）
+	{name} ({size}³)	{name}（{size}³）
+	{name} ({subject})	{name}（{subject}）
+	{name} ({subject}, {zoom})	{name}（{subject}，{zoom}）
+	{name} ({tool})	{name}（{tool}）
+	{name} ({zoom})	{name}（{zoom}）
+	{name} end	{name} 末端
+	{name} high	{name} 高端
+	{name} in degrees	{name}（度）
+	{name} low	{name} 低端
+	{name} opacity	{name} 不透明度
+	{name} {row}, {column}	{name} {row}，{column}
+	{name} — Dark	{name} — 深色
+	{name} — Light	{name} — 浅色
+	{name}, glyph {gid}	{name}，字形 {gid}
+	{name}, modified	{name}（已修改）
+	{name}, overridden	{name}（已覆盖）
+	{name}, some of the selection	{name}（部分选区）
+	{name}, {details}	{name}，{details}
+	{name}, {size}	{name}，{size}
+	{name}: {units}	{name}：{units}
+	{n} Digit Serial Number	{n} 位序号
+	{n} Layer	{n} 个图层
+	{n} Layers	{n} 个图层
+	{n} PR	{n} 个 PR
+	{n} PRs	{n} 个 PR
+	{n} action	{n} 个动作
+	{n} actions	{n} 个动作
+	{n} by {n} Average	{n}×{n} 平均
+	{n} color in a model that cannot be read was skipped.	跳过了 {n} 个无法读取颜色模式的颜色。
+	{n} color past the 256 the format holds was left out.	该格式最多容纳 256 个颜色，已略过 {n} 个超出的颜色。
+	{n} color stop	{n} 个颜色色标
+	{n} color stops	{n} 个颜色色标
+	{n} color was converted to RGB.	{n} 个颜色已转换为 RGB。
+	{n} color was kept transparent.	{n} 个颜色保持透明。
+	{n} color-book color was left out.	{n} 个色簿颜色被略过。
+	{n} color-book color was read as black.	{n} 个色簿颜色被读取为黑色。
+	{n} color-book colors were left out.	{n} 个色簿颜色被略过。
+	{n} color-book colors were read as black.	{n} 个色簿颜色被读取为黑色。
+	{n} colors in a model that cannot be read were skipped.	跳过了 {n} 个无法读取颜色模式的颜色。
+	{n} colors past the 256 the format holds were left out.	该格式最多容纳 256 个颜色，已略过 {n} 个超出的颜色。
+	{n} colors were converted to RGB.	{n} 个颜色已转换为 RGB。
+	{n} colors were kept transparent.	{n} 个颜色保持透明。
+	{n} command changed	{n} 个命令已更改
+	{n} command will change	{n} 个命令将更改
+	{n} commands changed	{n} 个命令已更改
+	{n} commands will change	{n} 个命令将更改
+	{n} commit	{n} 次提交
+	{n} commits	{n} 次提交
+	{n} contributor	{n} 位贡献者
+	{n} contributors	{n} 位贡献者
+	{n} entries beyond the suggestion limit	{n} 个条目超出建议上限
+	{n} entries cut at a limit	{n} 个条目因达到上限被截断
+	{n} entries were ignored: too many commands	已忽略 {n} 个条目：命令过多
+	{n} entry beyond the suggestion limit	{n} 个条目超出建议上限
+	{n} entry cut at a limit	{n} 个条目因达到上限被截断
+	{n} entry was ignored: too many commands	已忽略 {n} 个条目：命令过多
+	{n} error	{n} 个错误
+	{n} errors	{n} 个错误
+	{n} families	{n} 个字体系列
+	{n} family	{n} 个字体系列
+	{n} file is protected. Enter a password to open it.	{n} 个文件受保护。请输入密码以打开。
+	{n} files are protected. Enter a password to open them.	{n} 个文件受保护。请输入密码以打开。
+	{n} font source couldn't be loaded	{n} 个字体源无法加载
+	{n} font sources couldn't be loaded	{n} 个字体源无法加载
+	{n} font used in this document is not installed.	本文档使用的 {n} 种字体未安装。
+	{n} fonts used in this document are not installed.	本文档使用的 {n} 种字体未安装。
+	{n} glyph	{n} 个字形
+	{n} glyphs	{n} 个字形
+	{n} gradient, pattern or None swatch was not written.	未写入 {n} 个渐变、图案或“无”色板。
+	{n} gradient, pattern or None swatches were not written.	未写入 {n} 个渐变、图案或“无”色板。
+	{n} item	{n} 项
+	{n} item could not be read	{n} 个项目无法读取
+	{n} item not matched	{n} 个项目未匹配
+	{n} item without a shortcut	{n} 个项目没有快捷键
+	{n} items could not be read	{n} 个项目无法读取
+	{n} items not matched	{n} 个项目未匹配
+	{n} items without a shortcut	{n} 个项目没有快捷键
+	{n} key read approximately	{n} 个按键按近似值读取
+	{n} keys read approximately	{n} 个按键按近似值读取
+	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.	此图层复合记录的 {n} 个图层已被删除。请更新图层复合，或清除警告。
+	{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	此图层复合记录的 {n} 个图层已被删除。请更新图层复合，或清除警告。
+	{n} message	{n} 条消息
+	{n} messages	{n} 条消息
+	{n} name was cut to the length the format holds.	{n} 个名称已按格式允许的长度截断。
+	{n} names were cut to the length the format holds.	{n} 个名称已按格式允许的长度截断。
+	{n} new feature	{n} 个新功能
+	{n} new features	{n} 个新功能
+	{n} note	{n} 条注释
+	{n} notes	{n} 条注释
+	{n} of {count}	第 {n} 个，共 {count} 个
+	{n} of {total}	第 {n} 个，共 {total} 个
+	{n} opacity stop	{n} 个不透明度色标
+	{n} opacity stops	{n} 个不透明度色标
+	{n} plane	{n} 个平面
+	{n} planes	{n} 个平面
+	{n} point	{n} 个点
+	{n} points	{n} 个点
+	{n} preset	{n} 个预设
+	{n} preset selected	已选 {n} 个预设
+	{n} presets	{n} 个预设
+	{n} presets selected	已选 {n} 个预设
+	{n} result	{n} 个结果
+	{n} results	{n} 个结果
+	{n} sample	{n} 个取样
+	{n} samples	{n} 个取样
+	{n} saved shortcut could not be used	{n} 个已保存的快捷键无法使用
+	{n} saved shortcuts could not be used	{n} 个已保存的快捷键无法使用
+	{n} session has unsaved changes:	{n} 个会话有未保存的更改：
+	{n} shortcut also works in another scope	{n} 个快捷键也在另一作用域中生效
+	{n} shortcut is assigned more than once	{n} 个快捷键被分配了多次
+	{n} shortcuts also work in another scope	{n} 个快捷键也在另一作用域中生效
+	{n} shortcuts are assigned more than once	{n} 个快捷键被分配了多次
+	{n} spot or global color was written as a process color.	{n} 个专色或全局色已被写为印刷色。
+	{n} spot or global colors were written as process colors.	{n} 个专色或全局色已被写为印刷色。
+	{n} star	{n} 星
+	{n} stars	{n} 星
+	{n} step	{n} 个步骤
+	{n} steps	{n} 个步骤
+	{n} stop	{n} 个色标
+	{n} stops	{n} 个色标
+	{n} style	{n} 种样式
+	{n} style installed	已安装 {n} 种样式
+	{n} styles	{n} 种样式
+	{n} styles installed	已安装 {n} 种样式
+	{n} success	{n} 个成功项
+	{n} successes	{n} 个成功项
+	{n} theme file can't be read.	{n} 个主题文件无法读取。
+	{n} theme files can't be read.	{n} 个主题文件无法读取。
+	{n} warning	{n} 个警告
+	{n} warnings	{n} 个警告
+	{offline}: {message}	{offline}：{message}
+	{pane}: {first}, {second}	{pane}：{first}，{second}
+	{primary} Primary Hue	{primary} 原色色相
+	{primary} Primary Saturation	{primary} 原色饱和度
+	{property}: {value}	{property}：{value}
+	{row}: {cells}	{row}：{cells}
+	{script} Fonts	{script} 字体
+	{seconds} sec @ {speed}	{seconds} 秒 @ {speed}
+	{setting}: {value}	{setting}：{value}
+	{shown} of {n} results. Keep typing to narrow them.	共 {n} 个结果，已显示 {shown} 个。继续输入可缩小范围。
+	{slot}, {variant}	{slot}，{variant}
+	{standard} files can't be password-protected: remove the passwords or choose no standard	{standard} 文件不能设置密码保护：请移除密码，或不选择标准
+	{standard} files can't be {version}	{standard} 文件不能是 {version}
+	{standard} files can't carry editing data: turn off Preserve editing capabilities	{standard} 文件不能包含编辑数据：请关闭“保留编辑功能”
+	{standard} files can't have PDF layers: turn off Create PDF layers	{standard} 文件不能包含 PDF 图层：请关闭“创建 PDF 图层”
+	{status} ({style})	{status}（{style}）
+	{switch} {track}: click to switch, or drag across tracks to set them all	{switch} {track}：单击以切换，或在轨道间拖动以全部设置
+	{tab}, modified	{tab}（已修改）
+	{time} left	剩余 {time}
+	{title} menu	{title} 菜单
+	{title} moved to position {position} of {count}	{title} 已移至第 {position} 个位置，共 {count} 个
+	{title} settings	{title} 设置
+	{tone}: {text}	{tone}：{text}
+	{tone}: {text} ({detail})	{tone}：{text}（{detail}）
+	{value}, {mode}	{value}，{mode}
+	{version} can't limit printing to low resolution: choose PDF 1.4 or later, or allow high-resolution printing	{version} 无法将打印限制为低分辨率：请选择 PDF 1.4 或更高版本，或允许高分辨率打印
+	{version} encryption covers the metadata too: plaintext metadata needs PDF 1.5 or later	{version} 加密也覆盖元数据：明文元数据需要 PDF 1.5 或更高版本
+	{version} encrypts with 40-bit RC4: anyone with the file can find its key in minutes and open it, or lift its permissions, without a password. Choose PDF 1.6 or later for stronger protection	{version} 使用 40 位 RC4 加密：任何拿到文件的人都能在几分钟内找到密钥，无需密码即可打开文件或移除权限限制。请选择 PDF 1.6 或更高版本以获得更强保护
+	{version} passwords can have up to {limit} ASCII characters (PDF 1.7 and later take any)	{version} 密码最多可包含 {limit} 个 ASCII 字符（PDF 1.7 及更高版本不限）
+	{width} x {height}	{width} × {height}
+	{width} x {height} ({resolution} ppi)	{width} × {height}（{resolution} ppi）
+	ΔX:	ΔX：
+	ΔY:	ΔY：
+	“{input}” is not a time.	“{input}”不是有效时间。
+	“{name}” has damaged data. Open it anyway?	“{name}”包含损坏的数据。仍要打开吗？
+	“{name}” has unsaved changes from an earlier run, autosaved {age}.	“{name}”有上次运行中未保存的更改，自动保存于 {age}。
+	“{name}” was changed by another app after it was opened or saved here.	“{name}”在打开或保存后已被其他应用更改。
+	“{profile}” can't be used as a display profile: {reason}	“{profile}”不能用作显示器配置文件：{reason}
+	“{profile}” is a {space} profile, not an RGB profile.	“{profile}”是 {space} 配置文件，不是 RGB 配置文件。
+	(gap)	（间隙）
+	(no audio)	（无音频）
+	+Bin	新增资源
+	+LOC	新增行
+	2-Up	双联
+	4-Up	四联
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	你添加的来源未经审核，请只添加你信任的索引。每个字体在使用前仍会根据其索引进行检查。
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	开启 ArtCraft Launcher › 设置 › AI 智能体 › 允许 AI 智能体使用 Craft 应用后，Claude 等 AI 应用可以在此窗口中打开、编辑和保存文档。只有本计算机上的程序才能连接。
+	Active Monitor	活动监视器
+	Add Marker (M)	添加标记（M）
+	Add a source	添加来源
+	Add a timecode row	添加时间码行
+	Add space between Asian and Latin text	在亚洲文字与西文之间添加间距
+	Add space between Asian text and numbers	在亚洲文字与数字之间添加间距
+	Add/Remove Keyframe	添加/移除关键帧
+	Added. It downloads once downloads are allowed.	已添加。允许下载后，将会下载此来源。
+	Address:	地址：
+	All Events	所有事件
+	All Fonts	所有字体
+	All Scripts	所有文字系统
+	All Tools	所有工具
+	All categories	所有类别
+	All printer's marks	所有打印机标记
+	All sources	所有来源
+	Allow Latin text to wrap in the middle of a word	允许西文在单词中间换行
+	Allow downloads to update	如需更新，请先允许下载
+	Allow font downloads	允许下载字体
+	Allow hanging punctuation	允许标点溢出边界
+	Alphabet	字母表
+	Alt text	替代文字
+	Analogous	类似色
+	Analogous 2	类似色 2
+	Any Character	任意字符
+	Any Digit	任意数字
+	Any Kind	所有类型
+	Any Letter	任意字母
+	Any except extracting pages	除提取页面外的任何操作
+	Any language	任意语言
+	Any script	任意文字系统
+	Aperture	光圈
+	Apply Asian line-breaking rules (kinsoku)	应用亚洲文字的断行规则（禁则）
+	Apply Default Transitions	应用默认过渡
+	Apply to All	应用到全部
+	Art Optimized	图稿优化
+	Asian Typography	亚洲版式
+	Assign profile:	指定配置文件：
+	At least	最小值
+	Audio Samples	音频采样
+	Auto Select GIF/JPEG	自动选择 GIF/JPEG
+	Available to all apps	所有应用可用
+	Back	返回
+	Beginning of Word	单词开头
+	Bleach Bypass	跳过漂白
+	Bleeds	出血
+	Bottom left	左下
+	Bottom right	右下
+	Camera	相机
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	无法连接预览服务器 {server}：{error}。请检查“设置 → 高级”中的地址。
+	Cancelled	已取消
+	Caret Character	脱字号
+	Caribbean	加勒比
+	Case	大小写
+	Case-sensitive	区分大小写
+	Categories	类别
+	Cerulean	蔚蓝
+	Changed since added	添加后已更改
+	Changes allowed	允许的更改
+	Character Spacing	字符间距
+	Character in Range	范围内的字符
+	Character spacing	字符间距
+	Check Again	重新检查
+	Check All	全选
+	Checking for updates…	正在检查更新…
+	Clear Filters	清除筛选条件
+	Clear Finished	清除已完成
+	Clear Search	清除搜索
+	Clear Similar Fonts	清除相似字体
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	点击以定位源素材；按住 Command/Ctrl 拖动可将此标记移到另一脚本行
+	Clip to Artboard	裁剪到画板
+	Clipboard Contents	剪贴板内容
+	Clipping	削波
+	Clips	剪辑
+	Close Panel Group	关闭面板组
+	Color Models	颜色模型
+	Color Picker…	颜色选择器…
+	Color bars	色彩条
+	Color images	彩色图像
+	Column Break	分栏符
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	按住 Command（Mac）或 Ctrl（Windows）拖动以调整拍摄条长度
+	Comments:	注释：
+	Complementary	互补色
+	Complementary 2	互补色 2
+	Compound	复合
+	Compound 2	复合 2
+	Compress punctuation at the start of a line	压缩行首标点
+	Compress text and line art	压缩文字与线条图
+	Continue in Background	在后台继续
+	Convert text to outlines	将文字转换为轮廓
+	Cool	冷色
+	Copy RGB values	复制 RGB 值
+	Couldn't copy to your system's fonts folder: {error}	无法复制到系统的字体文件夹：{error}
+	Couldn't download	无法下载
+	Couldn't install	无法安装
+	Couldn't remove	无法移除
+	Couldn't update system fonts	无法更新系统字体
+	Count:	数量：
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager 会从 {host}（你添加的来源 {source} 的服务器）下载 {family}（{size}），并在使用前检查每个文件。
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager 会从 {source} 下载 {family}（{size}），并在使用前检查每个文件。
+	Create PDF layers from layers and sublayers	从图层和子图层创建 PDF 图层
+	Current Settings	当前设置
+	Current Slice	当前切片
+	Curved	曲线
+	Curved Arrow Connector	曲线箭头连接符
+	Curved Connector	曲线连接符
+	Cyrillic	西里尔文
+	Day	日
+	Decimal	小数点
+	Deep	深
+	Default tab stops:	默认制表位：
+	Delete Color	删除颜色
+	Designed by {designer}	设计师：{designer}
+	Destinations	目标
+	Distributed	分散对齐
+	Divide Horizontally Into	水平分割为
+	Divide Vertically Into	垂直分割为
+	Document open password	文档打开口令
+	Document profile	文档配置文档
+	Don't add space between paragraphs of the same style	相同样式的段落间不添加间距
+	Don't hyphenate	不断字
+	Double	双线
+	Double-click to edit Page	双击编辑页码
+	Double-click to edit Scene	双击编辑场景号
+	Download from {source}?	要从 {source} 下载吗？
+	Downloading	正在下载
+	Downloading the sources…	正在下载来源…
+	Downloads are off	下载已关闭
+	Downloads stay allowed until you turn them off.	在你关闭之前，下载会一直保持允许状态。
+	Drag to change script wrapping	拖动以更改脚本换行位置
+	Drag to change the script's left margin	拖动以更改脚本左边距
+	Drop media here to create sequence.	将媒体拖到此处以创建序列。
+	Duration:	持续时间：
+	Each Slice	每个切片
+	Edit Workspaces	编辑工作区
+	Edited	已编辑
+	Elbow Arrow Connector	肘形箭头连接符
+	Elbow Connector	肘形连接符
+	Embed page thumbnails	嵌入页面缩略图
+	Enable copying of text, images and other content	启用复制文字、图像与其他内容
+	Enable plaintext metadata	启用纯文本元数据
+	Enable text access for screen readers	启用屏幕阅读器的文字访问
+	Encoding {n}%	编码 {n}%
+	Encryption	加密
+	Encryption: {name} (set by Compatibility)	加密：{name} (由兼容性设置)
+	End of Word	单词结尾
+	Equal column width	栏宽相等
+	Errors Only	仅错误
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	所有 Craft 应用都使用字体存储区中的字体。系统字体需使用系统自带的字体工具添加和移除。
+	Exactly	固定值
+	Existing File or Web Page	现有文件或网页
+	Exit Trim Mode	退出修剪模式
+	Expand Panels	展开面板
+	Fade In	淡入
+	Fade Out	淡出
+	Failed: {e}	失败：{e}
+	Families	字体系列
+	Feet + Frames 16mm	英尺 + 帧 16mm
+	Feet + Frames 35mm	英尺 + 帧 35mm
+	Figures	数字
+	File name	文件名
+	File type	文件类型
+	Files of a PDF standard can't be password-protected.	PDF 标准的文件无法设置密码保护。
+	Files of this standard tag their colours with ICC profiles.	此标准的文件会以 ICC 配置文件标记颜色。
+	Filters	滤镜
+	Find What Expression	查找到的表达式
+	Find What Text	查找到的文本
+	Find options	查找选项
+	Find text	查找文本
+	Find what:	查找内容：
+	Finding printers…	正在查找打印机…
+	First line	首行
+	Float	浮动
+	Font Details	字体详细信息
+	Font Technology	字体技术
+	Font previews are unavailable	字体预览不可用
+	Font sources	字体来源
+	Font store	字体商店
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	未安装的字体在你预览时会显示示例。在你允许之前，不会下载任何内容。
+	Fonts you install from Browse go here, for every Craft app.	从“浏览”安装的字体会显示在这里，供所有 Craft 应用使用。
+	Forest	森林绿
+	Formatting exceptions	格式例外
+	From each font's source, only when you install or preview a font.	仅在你安装或预览字体时，从各字体的来源下载。
+	Gain	增益
+	Generating waveform…	正在生成波形…
+	Getting the list of languages…	正在获取语言列表…
+	Go To	定位
+	Go to next keyframe	转到下一个关键帧
+	Go to previous keyframe	转到上一个关键帧
+	Go to what:	定位目标：
+	Grain Size	颗粒大小
+	Grayscale images	灰度图像
+	Handwriting	手写
+	Hanging Indent	悬挂缩进
+	Heavy	特重
+	Hide password	隐藏密码
+	High Contrast	高对比
+	High Contrast 2	高对比 2
+	High Contrast 3	高对比 3
+	Ignore punctuation characters	忽略标点符号
+	Ignore white-space characters	忽略空白字符
+	In Point	入点
+	In/Out Duration	入点/出点时长
+	Include Artboard Fill	包含画板填色
+	Include non-printing layers	包含非打印图层
+	Incoming	入点
+	Indentation	缩进
+	Indents and Spacing	缩进和间距
+	Index address	索引地址
+	Insert Hyperlink	插入超链接
+	Install	安装
+	Install for All Apps	为所有应用安装
+	Install for Craft Apps Only	仅为 Craft 应用安装
+	Install {family}	安装 {family}
+	Install {style}	安装 {style}
+	Installed from {source}	已从 {source} 安装
+	Installed on this system	已安装在此系统中
+	Installing	正在安装
+	Installing…	正在安装…
+	Inverted	反向
+	Iris	光圈
+	Keep fonts in Craft apps only	字体仅限 Craft 应用使用
+	Keep in Craft apps only	仅保留在 Craft 应用中
+	Keep lines together	段中不分页
+	Keep with next	与下段同页
+	Kept in Craft apps only	仅限 Craft 应用使用
+	Languages · {n}	语言 · {n}
+	Lavender	薰衣草
+	Leader	前导符
+	Left Complement	左侧互补
+	Left Indent	左缩进
+	Left-to-right	从左向右
+	Lens Blur	镜头模糊
+	Level:	级别：
+	License	许可证
+	Lift (;)	提升（；）
+	Line and Page Breaks	换行和分页
+	Line between	分隔线
+	Line breaking	断行
+	Link to:	链接到:
+	Linked Selection	关联选择
+	Liquify	液化
+	Loading…	正在加载…
+	Looking for installed fonts…	正在查找已安装的字体…
+	Lossy	有失真
+	Low Resolution	低分辨率
+	Make available to all apps	设为所有应用可用
+	Mango	芒果色
+	Manual Line Break	手动换行符
+	Manual Page Break	手动分页符
+	Mark as decorative	标记为装饰性
+	Mark as trapped	标示为已陷印
+	Marker	标记
+	Marks	标记
+	Marks and Bleeds	标记和出血
+	Match case	区分大小写
+	Match prefix	匹配前缀
+	Match suffix	匹配后缀
+	Maximize Frame	最大化框架
+	Media Time	媒体时间
+	Medium Resolution	中分辨率
+	Menu	菜单
+	Menu bar	菜单栏
+	Mirror indents	对称缩进
+	Missing Fonts	缺失的字体
+	Missing Profile	缺少配置文件
+	Monochromatic	单色
+	Monochrome images	单色图像
+	Month	月
+	More Colors…	其他颜色…
+	More Columns…	更多栏…
+	More tabs	更多选项卡
+	Move Artboard	移动画板
+	Move Panel To	将面板移至
+	Move Slice	移动切片
+	Multiple	多倍行距
+	Muted	柔和
+	Narrow	窄
+	Navigator Panel Options	导航器面板选项
+	New PDF Preset	新建 PDF 预设
+	No background jobs.	无后台任务。
+	No events.	无事件。
+	No fonts match	没有匹配的字体
+	No icons match your search.	没有与搜索匹配的图标。
+	No installed fonts match	没有匹配的已安装字体
+	No matches	无匹配项
+	No sheets	无纸张
+	No styles	没有样式
+	Nonbreaking Hyphen	不间断连字符
+	None.	无。
+	Not	非
+	Not copied to your system's fonts folder: {file} already has the font name {name}	未复制到系统的字体文件夹：{file} 已使用字体名称 {name}
+	Not copied to your system's fonts folder: {file} is in the way	未复制到系统的字体文件夹：已有同名文件 {file}
+	Not curated	未经审核
+	Not installed	未安装
+	Nothing is installed until you allow downloads.	在你允许下载之前，不会安装任何内容。
+	Notice	声明
+	Num Occurrences	出现次数
+	Number:	数量：
+	Numbers	编号
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	关闭后：安装时还会将字体复制到你系统的字体文件夹，供所有应用使用。已安装的字体保持各自的设置。
+	Offset X	X 偏移
+	Offset right	向右偏移
+	One	一栏
+	One-sided	单面
+	Only in Craft apps: {reason}	仅限 Craft 应用：{reason}
+	Optimize for fast web view	优化快速 Web 查看
+	Optimize to File Size…	优化到文件大小…
+	Optional Hyphen	可选连字符
+	Out Point	出点
+	Outgoing	出点
+	Output Intent	输出意图
+	Overprint and Transparency Flattener	叠印和透明度拼合器
+	PDF 1.3 files have no transparency: the preset flattens it.	PDF 1.3 文件不支持透明度：预设会将其拼合。
+	PDF/A files carry their own output intent.	PDF/A 文件自带输出意图。
+	PDF/X-1a files are CMYK: every colour is converted to the destination (blank: the output intent's CMYK profile), untagged.	PDF/X-1a 文件为 CMYK：所有颜色都会转换至目的地 (留空：输出意图的 CMYK 配置文件)，且不加标记。
+	Page Down	下一屏
+	Page Up	上一屏
+	Page break before	段前分页
+	Page information	页面信息
+	Page {p} of {n}	第 {p} 页，共 {n} 页
+	Parade	并列
+	Paragraph Character	段落符号
+	Paragraph Mark	段落标记
+	Paragraph spacing	段落间距
+	Part of	隶属于
+	Password required	需要密码
+	Password-protected	受密码保护
+	Pentagram	五角星
+	Permissions	权限
+	Permissions password	权限密码
+	Picture	图片
+	Place in This Document	本文档中的位置
+	Preserve editing capabilities	保留编辑能力
+	Preview downloads this font ({size}) for this session without installing it.	预览会为本次会话下载此字体（{size}），但不会安装它。
+	Preview in Browser	在浏览器中预览
+	Preview: page {p} of {n}	预览：第 {p} 页，共 {n} 页
+	Previous 1 or More	前一项 1 次或多次
+	Print Preset	打印预设
+	Print in grayscale	灰度打印
+	Print settings	打印设置
+	Printer default	打印机默认
+	Printing allowed	允许打印
+	Program	节目
+	Properties…	属性…
+	Rating	评级
+	Re-type Password	重新输入密码
+	Recently Used Fonts	最近使用的字体
+	Registration marks	套准标记
+	Regular expressions	正则表达式
+	Rejected	已拒绝
+	Remaining	剩余
+	Remove All	全部移除
+	Remove Row	删除行
+	Remove it with your system's font tools	请使用系统的字体工具移除
+	Remove {name}	删除{name}
+	Remove {source}	移除 {source}
+	Remove {style}	移除 {style}
+	Removing	正在移除
+	Replace & Find	替换并查找
+	Replace All	全部替换
+	Replace with:	替换为：
+	Replace…	替换…
+	Require a password to open the document	打开文档时需要密码
+	Reset Panel	重置面板
+	Reset Parameter	重置参数
+	Reset to default: {value}	重置为默认值：{value}
+	Resize Artboard	调整画板大小
+	Resize Slice	调整切片大小
+	Restore Generated Table	恢复生成的颜色表
+	Restore Original	恢复原始
+	Restrict printing, editing and other tasks	限制打印、编辑及其他操作
+	Retry	重试
+	Reverse Order	逆序
+	Right Complement	右侧互补
+	Right Indent	右缩进
+	Right-to-left	从右向左
+	Roll	滚动
+	Rose	玫瑰红
+	Rotate with shape	与形状一起旋转
+	Round Cap	圆头端点
+	Round Join	圆角连接
+	Sample Text	示例文本
+	Sans serif	无衬线
+	Saturation and brightness	饱和度和亮度
+	Save Summary…	存储摘要…
+	Scroll ribbon left	向左滚动功能区
+	Scroll ribbon right	向右滚动功能区
+	Search Options	搜索选项
+	Search icons	搜索图标
+	Search installed fonts	搜索已安装的字体
+	Searching… {s}/{p}	正在搜索… {s}/{p}
+	Section Break	分节符
+	Section Character	章节号
+	Select a printer	选择打印机
+	Selected text	所选文字
+	Selection preview	选择预览
+	Send exports here with Send to Queue, then start the queue.	通过“发送到队列”将导出发送到此，然后启动队列。
+	Sentence	句子
+	Set base color to the current color	将基色设为当前颜色
+	Setup…	设置…
+	Shades	阴影
+	Show Details	显示详细信息
+	Show all	全部显示
+	Show finished jobs	显示已完成的任务
+	Show graphs	显示图表
+	Show password	显示密码
+	Showing the first {count} items.	仅显示前 {count} 项。
+	Single	单线
+	Snap in Timeline (S)	在时间轴中吸附（S）
+	Source:	源：
+	Space	空格
+	Split Complementary	分裂互补色
+	Standard Colors	标准色
+	Start Queue	启动队列
+	Straight	直线
+	Straight Arrow Connector	直线箭头连接符
+	Straight Connector	直线连接符
+	Suppress line numbers	取消行号
+	System fonts are removed with your system's own font tools.	系统字体需通过系统自带的字体工具移除。
+	Tab Character	制表符字符
+	Tab stop position:	制表位位置：
+	Tab stops to be cleared:	要清除的制表位：
+	Table Column Width	表格列宽
+	Tabs…	制表位…
+	Tan	棕褐
+	Teal	蓝绿
+	Teal & Orange	青色与橙色
+	Template	模板
+	Tetrad	四色组
+	Tetrad 2	四色组 2
+	Tetrad 3	四色组 3
+	Text Box	文本框
+	Text to display:	要显示的文字：
+	The Craft apps only setting couldn't be applied: {error}	无法应用“仅限 Craft 应用”设置：{error}
+	The download setting couldn't be saved: {error}	无法保存下载设置：{error}
+	The font indexes can't be read: {error}	无法读取字体索引：{error}
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	此地址的索引与最初下载的索引不同。从中安装之前，请先检查此来源。
+	The source couldn't be added: {error}	无法添加来源：{error}
+	The source couldn't be removed: {error}	无法移除来源：{error}
+	Theme Colors	主题颜色
+	This family comes from a source you added. Craft doesn't review it.	此字体系列来自你添加的来源。Craft 不会审核它。
+	This folder can't be read: {error}	无法读取此文件夹：{error}
+	This point forward	插入点之后
+	This section	本节
+	Three	三栏
+	Timeline Display Settings	时间轴显示设置
+	Tints	淡色
+	Today	今天
+	Toggle animation	切换动画
+	Top left	左上
+	Top right	右上
+	Triad	三色组
+	Triad 2	三色组 2
+	Triad 3	三色组 3
+	Trim Backward	向后修剪
+	Trim Backward Many	大幅向后修剪
+	Trim Forward	向前修剪
+	Trim Forward Many	大幅向前修剪
+	Trim marks	裁切标记
+	Try Again	重试
+	Try another name.	请尝试其他名称。
+	Two	两栏
+	Type Optimized	文字优化
+	Type Password	输入密码
+	URL:	URL：
+	Unavailable	不可用
+	Undo History	撤消历史记录
+	Undo {n} Actions	撤消 {n} 项操作
+	Undock Panel	取消停放面板
+	Undock Panel Group	取消停放面板组
+	Unit	单位
+	Unshift All Colors	取消偏移所有颜色
+	Update available	有可用更新
+	Update sources	更新来源
+	Updating system fonts	正在更新系统字体
+	Upstream: {url}	上游项目：{url}
+	Use document bleed settings	使用文档的出血设置
+	Use wildcards	使用通配符
+	Variable	可变
+	Vectorscope HLS	矢量示波器 HLS
+	Vectorscope YUV	矢量示波器 YUV
+	View PDF after saving	存储后查看 PDF
+	View {n}	查看 {n}
+	Vivid	鲜艳
+	Warm	暖色
+	Warnings and Errors	警告与错误
+	Waveform	波形
+	Weak	弱
+	White Space	空白
+	Whole document	整篇文档
+	Whole words	全字匹配
+	Whole words only	仅全字匹配
+	Wide	宽体
+	Widow/Orphan control	孤行控制
+	Width and spacing	宽度和间距
+	Work Area	工作区域
+	Year	年份
+	Your system's fonts folder couldn't be updated: {error}	无法更新系统的字体文件夹：{error}
+	Your text	你的文本
+	[Custom]	[自定义]
+	[Unnamed]	[未命名]
+	above	以上
+	of characters used	使用的字符数
+	per slice	每个切片
+	to	到
+	{c} of {n}{more}	{c} / {n}{more}
+	{from} to {to}	{from} 到 {to}
+	{list} and {n} more	{list} 及另外 {n} 种
+	{name} wasn't found.	未找到 {name}。
+	{n} items	{n} 项
+	{n} sessions have unsaved changes:	{n} 个会话存在未保存的更改：
+	{source}: {error}	{source}：{error}
+	{what} {percent} %	{what} {percent}%
+	ΔLOC	净增行
+	“{name}” has security restrictions. Enter its permissions password to lift them.	“{name}”有安全限制。请输入其权限密码以解除限制。
+	“{name}” is protected. Enter a password to open it.	“{name}”受保护。请输入密码以打开。
+	−LOC	删除行
+	Bin path	素材箱路径
+	Can't read the file: {reason}	无法读取文件：{reason}
+	Candidates	候选项
+	Clear Recent Folders	清除最近使用的文件夹
+	Clip Name	剪辑名称
+	Desktop	桌面
+	Downloads	下载
+	Embedded	嵌入
+	Exact name matches only	仅精确名称匹配
+	Extension differs (.{found} vs .{wanted})	扩展名不同（.{found} 与 .{wanted}）
+	File Path	文件路径
+	File name differs ({found} vs {wanted})	文件名不同（{found} 与 {wanted}）
+	Find Missing Links…	查找缺失的链接…
+	Find the missing files, or leave them offline.	查找缺失的文件，或将它们保持离线。
+	Freeform View	自由形式视图
+	Go to Link	转到链接
+	Icon View	图标视图
+	Keep in Places	保留在位置中
+	Leave All Offline	全部保持离线
+	Leave Offline	保持离线
+	Link Anyway	仍然链接
+	Link Info	链接信息
+	Link Media	链接媒体
+	Links Menu	链接菜单
+	Locate…	定位…
+	Match file properties	匹配文件属性
+	Movies	影片
+	Music	音乐
+	Network	网络
+	New Bin	新建素材箱
+	No candidates found	未找到候选项
+	No candidates yet. Search a folder or locate the file.	尚无候选项。请搜索文件夹或定位文件。
+	No items match the search	没有符合搜索条件的项目
+	No links	无链接
+	No preview	无预览
+	Not followed: {reason}	未跟随：{reason}
+	Not the same file: the contents differ	不是同一文件：内容不同
+	Not the same file: {found} bytes, the original had {wanted}	不是同一文件：{found} 字节，原始文件为 {wanted} 字节
+	Page {n}	第 {n} 页
+	Pictures	图片
+	Places	位置
+	Project	项目
+	Recent Folders	最近使用的文件夹
+	Relink others automatically	自动重新链接其他项
+	Relink to Folder…	重新链接到文件夹…
+	Relink…	重新链接…
+	Remove from Places	从位置中移除
+	Render failed	渲染失败
+	Reveal in File Manager	在文件管理器中显示
+	Same File	相同文件
+	Search finished	搜索完成
+	Search in:	搜索位置：
+	Searching…	正在搜索…
+	Searching… {n} file	正在搜索… {n} 个文件
+	Searching… {n} files	正在搜索… {n} 个文件
+	Show Embedded	显示已嵌入
+	Show Missing	显示缺失
+	Show Modified	显示已修改
+	Show in File Manager	在文件管理器中显示
+	Show in Finder	在访达中显示
+	Show {n} hidden place	显示 {n} 个隐藏位置
+	Show {n} hidden places	显示 {n} 个隐藏位置
+	Sort Icons	排序图标
+	Sort by Kind	按类型排序
+	Sort by Name	按名称排序
+	Sort by Status	依状态排序
+	This bin is empty	此素材箱为空
+	Up One Level	上移一级
+	Update Link	更新链接
+	User Order	用户顺序
+	Volumes	宗卷
+	different file	不同文件
+	matches	匹配项
+	same file	相同文件
+	the link is not a file path	链接不是文件路径
+	the path is not valid	路径无效
+	the path is on another computer	路径位于另一台电脑
+	the path names a device, not a file	路径指向设备，而不是文件
+	{label}: {name}{details}	{label}：{name}{details}
+	{selected} of {total} items selected	已选择 {selected} 个，共 {total} 个
