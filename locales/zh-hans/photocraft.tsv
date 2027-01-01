@@ -6941,3 +6941,74 @@ cameraRaw	Tint	色偏
 	Watercolor	水彩
 	Zoom In (hold, drag to scrub)	放大（按住，拖动以调节）
 	Zoom Out (hold)	缩小（按住）
+	Healing 30 px	修复 30 像素
+	Square Selection	方形选区
+	Selection 1920 x 1080 px	选区 1920 x 1080 像素
+	Magnetic Lasso Feathered 2 px	磁性套索（羽化 2 像素）
+	Crop Keeping Pixels	裁剪（保留像素）
+	Fill Exact Color	填充（精确颜色）
+	Fill All Matching Pixels	填充（所有匹配像素）
+	Pen Shape Layer	钢笔（形状图层）
+	Body Text 12 pt	正文 12 点
+	Heading 36 pt	标题 36 点
+	Vertical Text 24 pt	直排文字 24 点
+	Rounded Rectangle 16 px	圆角矩形 16 像素
+	Ellipse Work Path	椭圆（工作路径）
+	Arrow 3 px	箭头 3 像素
+	Line 8 px	线条 8 像素
+	Custom Shape Work Path	自定形状（工作路径）
+	Background Eraser Once 40 px	背景橡皮擦（一次）40 像素
+	Converting layers	正在转换图层
+	Copying pixels	正在复制像素
+	Decoding	正在解码
+	Flattening	正在拼合
+	Importing brushes	正在导入画笔
+	Loading document fonts	正在加载文档字体
+	Loading fonts	正在加载字体
+	Making selection	正在建立选区
+	Photomerge: aligning images	照片合并：对齐图像
+	Photomerge: blending images	照片合并：混合图像
+	Photomerge: warping images	照片合并：变形图像
+	Placing	正在置入
+	Placing layers	正在置入图层
+	Preparing layers	正在准备图层
+	Reading channel	正在读取通道
+	Reading the layer	正在读取图层
+	Resizing	正在调整大小
+	Writing	正在写入
+	Apply Image	应用图像
+	Calculations	计算
+	Create Layers	创建图层
+	Deferred Blur	延迟模糊
+	HDR Toning	HDR 色调
+	Photomerge	照片合并
+	Replace Color	替换颜色
+	Adwaita (Light)	Adwaita（浅色）
+	Adwaita (Dark)	Adwaita（深色）
+	Selection 4 x 6 in	选区 4 x 6 英寸
+	Crop 4 x 6 in	裁剪 4 x 6 英寸
+	Selection 5 x 7 in	选区 5 x 7 英寸
+	Crop 5 x 7 in	裁剪 5 x 7 英寸
+	Selection 8 x 10 in	选区 8 x 10 英寸
+	Crop 8 x 10 in	裁剪 8 x 10 英寸
+	Selection A3 297 x 420 mm	选区 A3 297 x 420 毫米
+	Crop A3 297 x 420 mm	裁剪 A3 297 x 420 毫米
+	Selection A4 210 x 297 mm	选区 A4 210 x 297 毫米
+	Crop A4 210 x 297 mm	裁剪 A4 210 x 297 毫米
+	Type Inter Regular 9 pt	文字 Inter 常规 9 点
+	Type Inter Regular 12 pt	文字 Inter 常规 12 点
+	Type Inter Regular 24 pt	文字 Inter 常规 24 点
+	Type Inter Regular 48 pt	文字 Inter 常规 48 点
+	Type Inter Medium 9 pt	文字 Inter 中等 9 点
+	Type Inter Medium 12 pt	文字 Inter 中等 12 点
+	Type Inter Medium 24 pt	文字 Inter 中等 24 点
+	Type Inter Medium 48 pt	文字 Inter 中等 48 点
+	Type Inter SemiBold 9 pt	文字 Inter 半粗 9 点
+	Type Inter SemiBold 12 pt	文字 Inter 半粗 12 点
+	Type Inter SemiBold 24 pt	文字 Inter 半粗 24 点
+	Type Inter SemiBold 48 pt	文字 Inter 半粗 48 点
+	Type JetBrains Mono Regular 9 pt	文字 JetBrains Mono 常规 9 点
+	Type JetBrains Mono Regular 12 pt	文字 JetBrains Mono 常规 12 点
+	Type JetBrains Mono Regular 24 pt	文字 JetBrains Mono 常规 24 点
+	Type JetBrains Mono Regular 48 pt	文字 JetBrains Mono 常规 48 点
+	“{job}” is still running on this document; wait for it to finish or cancel it (Esc)	“{job}”正在此文档上运行；请等它结束或取消（Esc）
